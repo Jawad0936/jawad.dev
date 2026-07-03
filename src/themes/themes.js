@@ -1,0 +1,130 @@
+export const themes = {
+  dark: {
+    id: 'dark',
+    name: 'Dark',
+    emoji: '🌑',
+    category: 'standard',
+    vars: {
+      '--bg':           '#0e0e10',
+      '--bg2':          '#18181c',
+      '--bg3':          '#222228',
+      '--border':       'rgba(255,255,255,0.07)',
+      '--border2':      'rgba(255,255,255,0.13)',
+      '--text':         '#e8e8ec',
+      '--text2':        '#a0a0b0',
+      '--muted':        '#7a7a8a',
+      '--accent':       '#c8f060',
+      '--accent2':      'rgba(200,240,96,0.15)',
+      '--accent-border':'rgba(200,240,96,0.3)',
+      '--warn':         '#ff7b54',
+      '--blue':         '#60a5fa',
+      '--radius':       '12px',
+      '--font-sans':    '"Inter", "DM Sans", sans-serif',
+      '--font-mono':    '"JetBrains Mono", "Fira Code", monospace',
+    }
+  },
+
+  light: {
+    id: 'light',
+    name: 'Light',
+    emoji: '☀️',
+    category: 'standard',
+    vars: {
+      '--bg':           '#f8f8f6',
+      '--bg2':          '#ffffff',
+      '--bg3':          '#f0f0ee',
+      '--border':       'rgba(0,0,0,0.08)',
+      '--border2':      'rgba(0,0,0,0.14)',
+      '--text':         '#1a1a2e',
+      '--text2':        '#444458',
+      '--muted':        '#888898',
+      '--accent':       '#5b21b6',
+      '--accent2':      'rgba(91,33,182,0.08)',
+      '--accent-border':'rgba(91,33,182,0.25)',
+      '--warn':         '#dc2626',
+      '--blue':         '#2563eb',
+      '--radius':       '12px',
+      '--font-sans':    '"Inter", "DM Sans", sans-serif',
+      '--font-mono':    '"JetBrains Mono", "Fira Code", monospace',
+    }
+  },
+
+  naruto: {
+    id: 'naruto',
+    name: 'Naruto',
+    emoji: '🍃',
+    category: 'creative',
+    vars: {
+      '--bg':           '#0d0a00',
+      '--bg2':          '#1a1200',
+      '--bg3':          '#261900',
+      '--border':       'rgba(255,140,0,0.15)',
+      '--border2':      'rgba(255,140,0,0.3)',
+      '--text':         '#fff8e7',
+      '--text2':        '#ffd580',
+      '--muted':        '#8a7040',
+      '--accent':       '#ff8c00',
+      '--accent2':      'rgba(255,140,0,0.12)',
+      '--accent-border':'rgba(255,140,0,0.4)',
+      '--warn':         '#ff3333',
+      '--blue':         '#4fc3f7',
+      '--radius':       '4px',
+      '--font-sans':    '"Noto Serif JP", "Cinzel", serif',
+      '--font-mono':    '"Sawarabi Mono", monospace',
+    }
+  },
+
+  got: {
+    id: 'got',
+    name: 'Game of Thrones',
+    emoji: '⚔️',
+    category: 'creative',
+    vars: {
+      '--bg':           '#0a0a0c',
+      '--bg2':          '#111118',
+      '--bg3':          '#1a1a24',
+      '--border':       'rgba(180,150,80,0.2)',
+      '--border2':      'rgba(180,150,80,0.35)',
+      '--text':         '#e8e0cc',
+      '--text2':        '#c8b880',
+      '--muted':        '#7a7060',
+      '--accent':       '#b49650',
+      '--accent2':      'rgba(180,150,80,0.1)',
+      '--accent-border':'rgba(180,150,80,0.4)',
+      '--warn':         '#8b0000',
+      '--blue':         '#4a6fa5',
+      '--radius':       '2px',
+      '--font-sans':    '"Cinzel", "Palatino Linotype", serif',
+      '--font-mono':    '"IM Fell English", serif',
+    }
+  },
+
+  cyberpunk: {
+    id: 'cyberpunk',
+    name: 'Cyberpunk',
+    emoji: '⚡',
+    category: 'creative',
+    vars: {
+      '--bg':           '#020010',
+      '--bg2':          '#080020',
+      '--bg3':          '#0e003a',
+      '--border':       'rgba(0,255,200,0.15)',
+      '--border2':      'rgba(0,255,200,0.3)',
+      '--text':         '#e0f0ff',
+      '--text2':        '#00ffc8',
+      '--muted':        '#406080',
+      '--accent':       '#ff006e',
+      '--accent2':      'rgba(255,0,110,0.12)',
+      '--accent-border':'rgba(255,0,110,0.4)',
+      '--warn':         '#ffcc00',
+      '--blue':         '#00ffc8',
+      '--radius':       '0px',
+      '--font-sans':    '"Share Tech Mono", "Orbitron", monospace',
+      '--font-mono':    '"Share Tech Mono", monospace',
+    }
+  },
+}
+
+export const themeList = Object.values(themes)
+export const standardThemes = themeList.filter(t => t.category === 'standard')
+export const creativeThemes = themeList.filter(t => t.category === 'creative')

@@ -1,0 +1,182 @@
+export const personal = {
+  name: "Jawad Ul Hassan",
+  shortName: "Jawad",
+  tagline: "Backend Engineer · Elixir · OTP · Targeting Pinterest",
+  bio: "Passionate Software Engineer with a strong foundation in backend development, driven by curiosity, creativity, and a mission to build impactful digital solutions. Skilled in Elixir, Java, and the MERN stack, with hands-on experience in fintech and mobile development. Currently building a portfolio of Elixir/OTP projects targeting a Pinterest backend internship.",
+  location: "Multan, Pakistan",
+  email: "jawadulhassan2001@gmail.com",
+  phone: "+923270508243",
+  photo: "https://jawad0936.github.io/portfolio/images/my_pic.png",
+  cv: "https://drive.google.com/file/d/1wsM0rpZ63JeV47mkWj8eA4LQqiylKoUf/view?usp=drive_link",
+  social: {
+    github:     "https://github.com/Jawad0936",
+    linkedin:   "https://www.linkedin.com/in/jawad-ul-hassan-61407423b",
+    medium:     "https://medium.com/@jawad.ul.hassan2001",
+    freelancer: "https://www.freelancer.com/u/jawadulhassann",
+  },
+}
+
+export const skills = [
+  { name: "Elixir",        level: 90, category: "backend"  },
+  { name: "Phoenix",       level: 88, category: "backend"  },
+  { name: "OTP / GenServer", level: 85, category: "backend" },
+  { name: "LiveView",      level: 82, category: "backend"  },
+  { name: "PostgreSQL",    level: 85, category: "backend"  },
+  { name: "Ecto",          level: 83, category: "backend"  },
+  { name: "Java",          level: 80, category: "backend"  },
+  { name: "React Native",  level: 78, category: "mobile"   },
+  { name: "React",         level: 75, category: "frontend" },
+  { name: "Node.js",       level: 72, category: "backend"  },
+  { name: "MongoDB",       level: 70, category: "database" },
+  { name: "Docker",        level: 65, category: "devops"   },
+]
+
+export const experience = [
+  {
+    company:    "Regbits",
+    role:       "Associate Software Engineer",
+    period:     "Dec 2024 – Present",
+    type:       "Full-time",
+    description: "Contributing to scalable fintech solutions as a Backend Engineer. Key contributor to Bamboo Wallet and AMI projects — responsible for API development, database optimization, and seamless system integration across cross-functional teams.",
+    tags: ["Backend", "Fintech", "API Development", "Database"],
+  },
+  {
+    company:    "GitInit",
+    role:       "Co-founder & Android Developer",
+    period:     "Jan 2023 – Jan 2024",
+    type:       "Startup",
+    description: "Co-founded a tech startup aimed at digitizing local businesses. Led end-to-end development of custom Android apps for retail and restaurant clients. Managed full project lifecycle from requirements gathering to deployment.",
+    tags: ["Android", "Co-founder", "Mobile", "Client Relations"],
+  },
+]
+
+export const education = [
+  {
+    institution: "FAST-NUCES",
+    degree:      "Bachelor's in Software Engineering",
+    period:      "Graduated April 2024",
+    description: "Studied at one of Pakistan's top CS institutions. Built a strong foundation in programming, databases, and software development. Actively participated in tech societies and academic projects.",
+  },
+  {
+    institution: "DataCamp",
+    degree:      "Professional Certifications",
+    period:      "August 2024",
+    description: "Completed certifications in Data Science, Python Programming, and Backend Development. Gained practical skills through interactive projects and real-world datasets.",
+  },
+]
+
+export const projects = [
+  {
+    id:          "focus-tracker",
+    name:        "Focus Tracker",
+    emoji:       "🎯",
+    tagline:     "Full-stack activity tracker for ADHD developers",
+    description: "A full-stack activity tracking system with persistent daily logs, OTP-supervised notifications, and real-time push. Built to solve a real personal problem — staying focused on long-term goals.",
+    tags:        ["Elixir", "Phoenix", "LiveView", "GenServer", "React Native", "Google OAuth", "PostgreSQL"],
+    highlights: [
+      "GenServer notification scheduler — alerts every 4–8 hours until you act",
+      "Phoenix PubSub real-time notifications in browser and mobile simultaneously",
+      "Soft-delete with auto system log on deletion — full audit trail",
+      "React Native mobile app — read + complete, JWT synced with web",
+    ],
+    pinterest:   "Demonstrates OTP supervision trees and Phoenix Channels — the exact patterns Pinterest uses in their notifications infrastructure.",
+    github:      "https://github.com/Jawad0936/focus_tracker",
+    color:       "#c8f060",
+  },
+  {
+    id:          "rate-limiter",
+    name:        "Rate Limiter",
+    emoji:       "⚡",
+    tagline:     "Token bucket + sliding window in pure OTP",
+    description: "A production-grade rate limiting service implementing two algorithms — token bucket for burst allowance and sliding window for fairness. Pinterest built the same thing in Elixir achieving sub-millisecond latency.",
+    tags:        ["Elixir", "GenServer", "ETS", "DynamicSupervisor", "Phoenix Plug", "OTP"],
+    highlights: [
+      "One GenServer per user — serialised writes, zero race conditions",
+      "ETS for concurrent reads — microsecond latency without hitting GenServer",
+      "DynamicSupervisor — spins up per-user processes on demand",
+      "Phoenix Plug — drop into any router pipeline with one line",
+    ],
+    pinterest:   "Pinterest publicly documented building their API and Ads API rate limiter in Elixir with this exact architecture.",
+    github:      "https://github.com/Jawad0936/rate_limiter",
+    color:       "#60a5fa",
+  },
+  {
+    id:          "notifications-pipeline",
+    name:        "Notifications Pipeline",
+    emoji:       "📡",
+    tagline:     "GenStage fan-out pipeline with back-pressure",
+    description: "A notifications fan-out system using GenStage and Broadway. Pinterest migrated their notifications from 10,000 lines of Java to 1,000 lines of Elixir running faster on half the servers. This is that pattern.",
+    tags:        ["Elixir", "GenStage", "Broadway", "Back-pressure", "PubSub", "LiveView"],
+    highlights: [
+      "Producer → ProducerConsumer → Consumer pool with back-pressure",
+      "Priority queue — overdue notifications jump ahead of upcoming",
+      "Broadway for batching, retries, and failure acknowledgement",
+      "LiveView real-time dashboard showing throughput and queue depth",
+    ],
+    pinterest:   "Direct replication of Pinterest's Java → Elixir notifications migration — same architectural decisions, same concurrency model.",
+    github:      "https://github.com/Jawad0936/notifications_pipeline",
+    color:       "#f472b6",
+  },
+  {
+    id:          "distributed-cache",
+    name:        "Distributed Cache",
+    emoji:       "🗄️",
+    tagline:     "Multi-node ETS cache with LRU + TTL",
+    description: "A distributed in-memory key-value cache with TTL expiry, LRU eviction, and multi-node distribution using Horde and libcluster. Nodes discover each other automatically via Gossip.",
+    tags:        ["Elixir", "Horde", "libcluster", "ETS", "LRU", "TTL", "Distributed Systems"],
+    highlights: [
+      "Local ETS reads — never leave the node, microsecond latency",
+      "Horde.Registry — process started on node A visible from node B",
+      "libcluster Gossip — nodes find each other on the same network automatically",
+      "Cache invalidation broadcast across all nodes via PubSub",
+    ],
+    pinterest:   "Covers the distributed caching layer Pinterest relies on to serve hundreds of millions of feed and recommendation requests.",
+    github:      "https://github.com/Jawad0936/distributed_cache",
+    color:       "#a78bfa",
+  },
+  {
+    id:          "circuit-breaker",
+    name:        "Circuit Breaker",
+    emoji:       "🔌",
+    tagline:     "OTP state machine library for fault tolerance",
+    description: "A circuit breaker library built as a proper OTP application. Wraps calls to external services — when failures exceed a threshold the circuit opens, protecting your system from cascading failures.",
+    tags:        ["Elixir", "OTP", "State Machine", "GenServer", "Telemetry", "Fault Tolerance"],
+    highlights: [
+      "Three-state machine: closed → open → half-open with configurable thresholds",
+      "Process.send_after for reset timer — no external scheduler needed",
+      "Fallback functions — return cached/default value when circuit is open",
+      "Telemetry events on every state transition for observability",
+    ],
+    pinterest:   "Fault tolerance is critical at Pinterest's scale. This library implements the resilience patterns their infrastructure team applies to every downstream dependency.",
+    github:      "https://github.com/Jawad0936/circuit_breaker",
+    color:       "#fb923c",
+  },
+  {
+    id:          "graphql-api",
+    name:        "GraphQL API",
+    emoji:       "🔗",
+    tagline:     "Pinterest-style Absinthe API with subscriptions",
+    description: "A Pinterest-inspired GraphQL API built with Absinthe — pins, boards, users, and real-time subscriptions. Includes dataloader batching, cursor pagination, auth middleware, and a full test suite.",
+    tags:        ["Elixir", "Absinthe", "GraphQL", "Dataloader", "Subscriptions", "Guardian", "PostgreSQL"],
+    highlights: [
+      "Dataloader batching — solves N+1 queries, one DB call per relationship",
+      "Cursor-based pagination — scalable, stable across concurrent inserts",
+      "Real-time subscriptions via Absinthe + Phoenix Channels WebSocket",
+      "Auth middleware pipeline — protects mutations, public queries open",
+    ],
+    pinterest:   "The client-facing API layer that ties all other projects together — demonstrating the complete Pinterest backend engineering skill set.",
+    github:      "https://github.com/Jawad0936/pinterest_api",
+    color:       "#34d399",
+  },
+]
+
+export const blogPosts = [
+  {
+    title:     "I Built a Focus Tracker in Elixir Because My Brain Won't Let Me Finish Anything",
+    subtitle:  "How I turned ADHD into a portfolio project targeting Pinterest",
+    date:      "2026",
+    link:      "https://medium.com/@jawad.ul.hassan2001",
+    tags:      ["Elixir", "ADHD", "OTP", "Pinterest"],
+    readTime:  "8 min read",
+  },
+]
